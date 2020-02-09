@@ -10,7 +10,7 @@ Para utilizar o GitHub vai ser necessário garantir que tem o Git instalado no s
 ## Configuração inicial no PhpStorm
 Abrir o PhpStorm.
 Se tiver um projeto aberto é recomendado fechá-lo para voltar à janela inicial de criação de um projeto.
-Nas opções de novo projeto escolha a opção "Get from Version Control"->"GitHub"
+Nas opções de novo projeto escolha a opção "Get from Version Control"->"git"
 Configurar o acesso ao GitHub de acordo com as instruções. 
 * Deve escolher a opção de **autenticação por "password"** e **criar uma conta no GitHub** para inserir na janela apresentada pelo PhpStorm
 * Na janela de "Clone Repository" introduza o URL https://github.com/deca-ua/201920_labmm4_perfilA
