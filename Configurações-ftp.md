@@ -5,10 +5,10 @@ Estas configurações são descritas de acordo com os menus e labels do PhpStorm
 
 ## PhpStorm:
 Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Configuration)
-* Clicar em ADD (+) -> Nome de identificação do servidor (Por exemplo, "Lab4"). Deve manter o tipo de acesso como "FTP"
+* Clicar em ADD (+) -> Nome de identificação do servidor (Por exemplo, "Lab4"). Deve manter o tipo de acesso como "FTPS"
 
 ## Separador Connection:
-* FTP host: labmm.clients.ua.pt
+* Host: labmm.clients.ua.pt
 * User name e Password: credenciais privadas de acesso ftp
 * Root path: /[login] (pode clicar no botão "Autodetect"
 * Web server root URL: http://labmm.clients.ua.pt/deca_19L4/[login]
